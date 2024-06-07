@@ -22,6 +22,8 @@
 
 ## Training the model
 1. Execute the command `python train.py`. This training part should take a few minutes.
+   - add `--sample-size <percent>` to control how much of the randomly sampled recorded data is used during training. Default: `--sample-size 1.0`
+   - add `--test-size <percent>` to control how much of the sampled data is reserved for validation. Default: `--test-size 0.1`
 2. Once the training is done, a classification report and a window showing the error graph over time will be displayed.
    - The graph should show the orange line closely following the blue line smoothly to zero. If it doesn't, either redo step 1 or redo the recording
    - If the classification report shows numbers that aren't all that promising, redo the recording, taking care of the environment you are in.
