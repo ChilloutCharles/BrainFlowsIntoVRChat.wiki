@@ -12,6 +12,8 @@
       - `--window-length`  length in seconds of eeg data pulled per session   (Default: 10)
       - `--window-buffer`  time in seconds before eeg data is recorded each session (delay after hitting enter)   (Default: 2)
       - `--overwrite`      option to overwrite existing recorded data. When set to `0`, new recorded data will be created side by side and will be used **collectively** during the training phase. `1` will delete existing recorded data and replace it with new. (Default: 1)
+      - `--start-delay`    delay in seconds between pressing enter and recording start (Default: 3)
+      - `--enable-sounds`  enables sound indicators for starting / stopping a recording (Default: Enabled)
 4. Follow on screen commands to completion. A file containing the recording will be generated.
    * Ex: `recorded_eeg.pkl`, `recorded_eeg1.pkl`, `recorded_eeg2.pkl`, etc.
 
